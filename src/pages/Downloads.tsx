@@ -180,7 +180,7 @@ export function Downloads() {
               the NexaMart POS build.
             </p>
           </div>
-          <a href="/downloads/NexaMartPOS-project-report.pdf" className="btn btn-ghost h-10 px-4 text-[13px]">
+          <a href={`${import.meta.env.BASE_URL}downloads/NexaMartPOS-project-report.pdf`} className="btn btn-ghost h-10 px-4 text-[13px]">
             <FileText size={15} />
             Open PDF
           </a>

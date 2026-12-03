@@ -1,5 +1,7 @@
 export type AppStatus = 'published' | 'coming-soon';
 
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+
 export type Build = {
   id: string;
   name: string;
@@ -80,47 +82,47 @@ export const apps: AppRecord[] = [
     icon: 'nexamart',
     screenshots: [
       {
-        src: '/screenshots/01_dashboard.png',
+        src: asset('/screenshots/01_dashboard.png'),
         alt: 'NexaMart POS dashboard with daily sales, low stock and recent transactions',
         caption: 'The dashboard opens on the numbers that matter today.',
       },
       {
-        src: '/screenshots/03_pos.png',
+        src: asset('/screenshots/03_pos.png'),
         alt: 'NexaMart POS checkout with category tiles, cart and payment summary',
         caption: 'Scan-first checkout with quick tiles, VAT and change due.',
       },
       {
-        src: '/screenshots/02_products.png',
+        src: asset('/screenshots/02_products.png'),
         alt: 'Products and inventory browser with categories and stock levels',
         caption: 'Products, categories and reorder levels in one tree.',
       },
       {
-        src: '/screenshots/05_transactions.png',
+        src: asset('/screenshots/05_transactions.png'),
         alt: 'Sales history with date filters and line item detail',
         caption: 'Every sale, filterable and auditable.',
       },
       {
-        src: '/screenshots/06_reports.png',
+        src: asset('/screenshots/06_reports.png'),
         alt: 'Report centre showing sales by payment method and top sellers',
         caption: 'Reports that answer real shop questions.',
       },
       {
-        src: '/screenshots/07_restock.png',
+        src: asset('/screenshots/07_restock.png'),
         alt: 'Receive stock form with supplier receipt and movement audit',
         caption: 'Receive supplier stock and keep the movement log.',
       },
       {
-        src: '/screenshots/08_itemqr.png',
+        src: asset('/screenshots/08_itemqr.png'),
         alt: 'Printable QR item label generated for a product SKU',
         caption: 'Generate printable QR labels for any product.',
       },
       {
-        src: '/screenshots/09_receiptqr.png',
+        src: asset('/screenshots/09_receiptqr.png'),
         alt: 'Receipt with a signed verification QR code',
         caption: 'Receipts carry a signed QR you can verify.',
       },
       {
-        src: '/screenshots/04_customers.png',
+        src: asset('/screenshots/04_customers.png'),
         alt: 'Customer list with contact details and total spend',
         caption: 'Customers, spend history and loyalty points.',
       },
@@ -171,7 +173,7 @@ export const apps: AppRecord[] = [
         id: 'portable',
         name: 'Portable release',
         kind: 'Portable',
-        file: '/downloads/NexaMartPOS-1.4.0-win-x64-portable.zip',
+        file: asset('/downloads/NexaMartPOS-1.4.0-win-x64-portable.zip'),
         size: '46.6 MB',
         hash: '49726B673003410161EEAFCA03D095127D0CF9BE1FF938B0FFB1651DD30AE561',
         requires: 'Windows 10/11 x64. Nothing else to install.',
@@ -181,7 +183,7 @@ export const apps: AppRecord[] = [
         id: 'developer',
         name: 'Developer build',
         kind: 'Developer',
-        file: '/downloads/NexaMartPOS-1.4.0-win-x64-dev.zip',
+        file: asset('/downloads/NexaMartPOS-1.4.0-win-x64-dev.zip'),
         size: '16.8 MB',
         hash: '84E3A6FC7D0364C87598DCE1139553CB79F32A8DB06C4FFD39089266A5F29182',
         requires: '.NET 10 Desktop Runtime (x64).',
@@ -192,7 +194,7 @@ export const apps: AppRecord[] = [
     ageRating: 'Everyone',
     languages: 'English',
     size: '46.6 MB download, 119 MB installed',
-    reportUrl: '/downloads/NexaMartPOS-project-report.pdf',
+    reportUrl: asset('/downloads/NexaMartPOS-project-report.pdf'),
   },
   {
     slug: 'job-seeker',
@@ -329,42 +331,42 @@ export const apps: AppRecord[] = [
     icon: 'restaurant',
     screenshots: [
       {
-        src: '/screenshots/restaurant/01_dashboard.png',
+        src: asset('/screenshots/restaurant/01_dashboard.png'),
         alt: 'Restaurant POS dashboard with daily sales, order counts and low stock alerts',
         caption: 'The dashboard shows sales, open orders and alerts at a glance.',
       },
       {
-        src: '/screenshots/restaurant/02_pos.png',
+        src: asset('/screenshots/restaurant/02_pos.png'),
         alt: 'Restaurant POS new order screen with menu items and cart',
         caption: 'Build orders quickly from the menu and send them to payment.',
       },
       {
-        src: '/screenshots/restaurant/03_orders.png',
+        src: asset('/screenshots/restaurant/03_orders.png'),
         alt: 'Restaurant POS orders screen with order status workflow',
         caption: 'Track orders and move them through the service workflow.',
       },
       {
-        src: '/screenshots/restaurant/04_tables.png',
+        src: asset('/screenshots/restaurant/04_tables.png'),
         alt: 'Restaurant POS tables screen with table capacity and status',
         caption: 'Manage dining tables, sections and availability.',
       },
       {
-        src: '/screenshots/restaurant/05_menu.png',
+        src: asset('/screenshots/restaurant/05_menu.png'),
         alt: 'Restaurant POS menu management screen with categories and pricing',
         caption: 'Maintain categories, menu items, prices and availability.',
       },
       {
-        src: '/screenshots/restaurant/06_customers.png',
+        src: asset('/screenshots/restaurant/06_customers.png'),
         alt: 'Restaurant POS customers screen with contact details and loyalty points',
         caption: 'Keep customer profiles, spend history and loyalty points.',
       },
       {
-        src: '/screenshots/restaurant/07_inventory.png',
+        src: asset('/screenshots/restaurant/07_inventory.png'),
         alt: 'Restaurant POS inventory screen with stock levels and restock logging',
         caption: 'Track stock, low-stock thresholds and restocks.',
       },
       {
-        src: '/screenshots/restaurant/08_reports.png',
+        src: asset('/screenshots/restaurant/08_reports.png'),
         alt: 'Restaurant POS reports screen with sales summary and top selling items',
         caption: 'Review sales summaries and top-selling items by period.',
       },
@@ -406,7 +408,7 @@ export const apps: AppRecord[] = [
         id: 'developer',
         name: 'Developer build',
         kind: 'Developer',
-        file: '/downloads/RestaurantPOS-2.0.0-win-x64-dev.zip',
+        file: asset('/downloads/RestaurantPOS-2.0.0-win-x64-dev.zip'),
         size: '16.4 MB',
         hash: '0B7A3D6188FBAF91418CD6EA5EC88A5F38082C1A410685ADB2BE809CE14DCAAE',
         requires: '.NET 10 Desktop Runtime (x64).',

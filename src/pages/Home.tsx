@@ -77,7 +77,7 @@ export function Home() {
           <div className="hero-collage relative mx-auto w-full max-w-[680px] animate-rise [animation-delay:120ms]">
             <div className="hero-shot hero-shot-main relative overflow-hidden rounded-xl border border-line bg-surface shadow-[0_32px_80px_-40px_rgba(23,19,20,0.55)]">
               <img
-                src="/screenshots/01_dashboard.png"
+                src={`${import.meta.env.BASE_URL}screenshots/01_dashboard.png`}
                 alt="NexaMart POS dashboard with daily sales, low stock and recent transactions"
                 className="aspect-[1942/1030] w-full object-cover object-top"
                 fetchPriority="high"
@@ -95,7 +95,7 @@ export function Home() {
 
             <div className="hero-shot hero-shot-side absolute -bottom-8 -left-4 hidden w-[42%] overflow-hidden rounded-lg border border-line bg-surface shadow-[0_24px_50px_-30px_rgba(23,19,20,0.6)] sm:block lg:-left-10">
               <img
-                src="/screenshots/03_pos.png"
+                src={`${import.meta.env.BASE_URL}screenshots/03_pos.png`}
                 alt="NexaMart POS checkout with product tiles, cart and payment totals"
                 className="aspect-[1942/1030] w-full object-cover object-top"
                 loading="lazy"
@@ -343,7 +343,7 @@ function Spotlight() {
     <div className="card grid overflow-hidden rounded-2xl lg:grid-cols-[1.25fr_1fr]">
       <div className="relative min-h-[260px] bg-surface-2">
         <img
-          src="/screenshots/06_reports.png"
+          src={`${import.meta.env.BASE_URL}screenshots/06_reports.png`}
           alt="NexaMart POS report centre with sales by payment method and top sellers"
           className="h-full w-full object-cover object-top"
           loading="lazy"
