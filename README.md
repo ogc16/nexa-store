@@ -1,16 +1,26 @@
 # Nexa Store
 
-A Microsoft Store style storefront for apps built by one developer. Built with React, TypeScript, Vite and Tailwind CSS.
+Store for my desktop and mobile applications. Built with React, TypeScript, Vite and Tailwind CSS.
 
 Published listings include **NexaMart POS 1.4.0** and **Restaurant POS 2.0.0**, alongside other apps in development.
 
 ## Screenshots
+
+### Light mode
 
 ![Nexa Store home page](docs/screenshots/home.png)
 
 ![Nexa Store apps catalogue](docs/screenshots/apps.png)
 
 ![Nexa Store app detail page](docs/screenshots/app-detail.png)
+
+### Dark mode
+
+![Nexa Store home page in dark mode](docs/screenshots/home-dark.png)
+
+![Nexa Store apps catalogue in dark mode](docs/screenshots/apps-dark.png)
+
+![Nexa Store app detail page in dark mode](docs/screenshots/app-detail-dark.png)
 
 ## What is inside
 
