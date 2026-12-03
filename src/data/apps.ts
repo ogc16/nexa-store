@@ -822,5 +822,5 @@ export const categoryCounts = categories.map((category) => ({
   count: apps.filter((app) => app.categories.includes(category)).length,
 }));
 
-export const platformGroups = ['Desktop', 'Phone'] as const;
+export const platformGroups = ['Phone', 'Desktop'] as const;
 export type PlatformGroup = (typeof platformGroups)[number];
